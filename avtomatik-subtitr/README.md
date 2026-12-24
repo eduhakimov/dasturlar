@@ -1,6 +1,6 @@
 # Avtomatik subtitr
 
-**Auto Subtitles** · Автоматические субтитры · 1.0.2
+**Auto Subtitles** · Автоматические субтитры · 1.0.3
 
 Video va audiodagi nutqni internetsiz matnga aylantiradi va subtitr yaratadi: o'zbek, rus, ingliz, turk va boshqa tillar. Qatorlarni tahrirlash, videoni qatordan ijro etish, SRT / VTT / TXT eksport va subtitrni videoga yozish.
 
