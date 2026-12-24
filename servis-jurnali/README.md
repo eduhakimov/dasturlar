@@ -1,6 +1,6 @@
 # Servis jurnali
 
-**Repair Shop Journal** · Журнал сервиса · 1.0.3
+**Repair Shop Journal** · Журнал сервиса · 1.0.4
 
 Kompyuter va texnika ta'mirlash ustaxonasi uchun jurnal: mijozlar, qurilmalar, buyurtmalar holati, ehtiyot qismlar, qabul kvitansiyasi va bajarilgan ishlar akti (PDF, QR kod), daromad ko'rsatkichlari, SMS matni va Excel eksport.
 

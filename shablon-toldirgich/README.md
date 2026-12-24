@@ -1,6 +1,6 @@
 # Ariza va shablon to'ldirgich
 
-**Template Filler** · Заполнение заявлений и шаблонов · 1.0.2
+**Template Filler** · Заполнение заявлений и шаблонов · 1.0.3
 
 Word (.docx) shablonlarini saqlangan shaxsiy ma'lumotlar bilan to'ldiruvchi oflayn dastur: profillar, tayyor o'zbekcha arizalar, formatni saqlab to'ldirish, PDF va Excel'dan ommaviy yaratish.
 

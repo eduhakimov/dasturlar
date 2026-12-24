@@ -1,6 +1,6 @@
 # Yangi kompyuter o'rnatuvchisi
 
-**New PC Installer** · Установщик для нового компьютера · 1.0.2
+**New PC Installer** · Установщик для нового компьютера · 1.0.3
 
 Kompyuter ustalari uchun: o'rnatuvchilar papkasidagi dasturlarni turini aniqlab, jim (silent) rejimda ketma-ket o'rnatadi; profillar, jurnal va Windows'ni tez sozlash bilan.
 

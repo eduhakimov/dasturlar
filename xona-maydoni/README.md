@@ -1,6 +1,6 @@
 # Xona maydoni hisobchisi
 
-**Room Area Schedule** · Расчёт площадей помещений · 1.0.2
+**Room Area Schedule** · Расчёт площадей помещений · 1.0.3
 
 Xonalar eksplikatsiyasini tuzish uchun dastur: qavatlar va xonalar, turli shakllar (to'rtburchak, G-simon, trapetsiya, doira, koordinatali ko'pburchak) bo'yicha maydon, perimetr, hajm va devor maydoni. Umumiy, yashash va foydali maydon jami; Excel, PDF, DXF eksport.
 

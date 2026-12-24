@@ -1,6 +1,6 @@
 # Takroriy fayl topuvchi
 
-**Duplicate File Finder** · Поиск дубликатов файлов · 1.0.2
+**Duplicate File Finder** · Поиск дубликатов файлов · 1.0.3
 
 Bir xil fayllarni, o'xshash rasmlarni va zaxira nusxalarni (Backup_of_*.cdr, "copy", "(1)") topadi. Ortiqchasini Savatga yuboradi, boshqa papkaga ko'chiradi yoki qattiq havola bilan almashtiradi.
 
