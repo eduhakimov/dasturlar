@@ -1,6 +1,6 @@
 # Chizma ramkasi va shtamp
 
-**Drawing Frame and Title Block** · Рамка и штамп чертежа · 1.0.2
+**Drawing Frame and Title Block** · Рамка и штамп чертежа · 1.0.3
 
 GOST 2.104 (1-shakl, 185×55 mm) bo'yicha chizma ramkasi va asosiy yozuvni to'ldiruvchi dastur. A4–A0 formatlar, varaqlar ro'yxatidan ko'p sahifali PDF, har bir varaq uchun DXF va AutoCAD uchun AutoLISP fayl yaratadi.
 

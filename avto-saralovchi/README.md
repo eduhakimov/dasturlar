@@ -1,6 +1,6 @@
 # Avto-saralovchi
 
-**Auto Sorter** · Автосортировщик · 1.0.2
+**Auto Sorter** · Автосортировщик · 1.0.3
 
 Yuklamalar, Ish stoli va boshqa papkalardagi fayllarni qoidalar bo'yicha toifa papkalariga taqsimlaydi: 1. Dizayn, 2. Rasmlar, 3. Video, 4. Hujjatlar va hokazo. Avval ko'rib chiqish, keyin saralash; har bir amalni bir bosishda qaytarish mumkin.
 

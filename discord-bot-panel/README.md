@@ -1,6 +1,6 @@
 # Discord bot boshqaruv paneli
 
-**Discord Bot Control Panel** · Панель управления Discord-ботом · 1.0.2
+**Discord Bot Control Panel** · Панель управления Discord-ботом · 1.0.3
 
 Kompyuterdagi Python yoki Node.js Discord botini boshqarish paneli. Botni konsol oynasisiz ishga tushiradi, jurnalini jonli ko'rsatadi, CPU va RAM ni kuzatadi, qulasa qayta ishga tushiradi. JSON ma'lumot fayllarini tahrirlash, loglarni ko'rish va yordamchi skriptlarni ishga tushirish ham bor.
 

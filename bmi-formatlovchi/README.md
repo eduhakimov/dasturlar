@@ -1,6 +1,6 @@
 # BMI formatlovchi
 
-**Thesis Formatter** · Форматирование ВКР · 1.0.2
+**Thesis Formatter** · Форматирование ВКР · 1.0.3
 
 Bitiruv malakaviy ishi (.docx) ni OTM talablari bo'yicha tekshiradi va formatlaydi: hoshiyalar, shrift, qator oralig'i, xatboshi, sarlavhalar, mundarija, sahifa raqamlari, bo'sh qatorlar va apostroflar. Asl fayl o'zgarmaydi.
 
