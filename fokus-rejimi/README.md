@@ -1,6 +1,6 @@
 # Fokus rejimi
 
-**Focus Mode** · Режим фокуса · 1.0.2
+**Focus Mode** · Режим фокуса · 1.0.3
 
 Pomodoro taymeri: fokus va tanaffuslarni boshqaradi, ish vaqtida chalg'ituvchi dasturlar va saytlarni bloklaydi, kunlik statistika yuritadi.
 

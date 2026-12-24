@@ -4,6 +4,7 @@
 |---|---|---|
 | Python | PSF License | https://www.python.org |
 | Qt for Python (PySide6), including Qt Multimedia and Qt SVG | LGPL-3.0 | https://www.qt.io/qt-for-python |
+| FFmpeg libraries of Qt Multimedia (avcodec-61.dll, avformat-61.dll, avutil-59.dll, swresample-5.dll, swscale-8.dll) | LGPL-2.1-or-later | https://doc.qt.io/qt-6/qtmultimedia-attribution-ffmpeg.html |
 | psutil | BSD-3-Clause | https://github.com/giampaolo/psutil |
 | NumPy | BSD-3-Clause | https://numpy.org |
 | pywin32 | PSF License | https://github.com/mhammond/pywin32 |

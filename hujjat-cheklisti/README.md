@@ -1,6 +1,6 @@
 # Stipendiya va hujjat chek-listi
 
-**Scholarship & Document Checklist** · Чек-лист документов и стипендий · 1.0.2
+**Scholarship & Document Checklist** · Чек-лист документов и стипендий · 1.0.3
 
 Stipendiya, grant, konferensiya, attestatsiya va xorijga safar uchun hujjat paketlarini kuzatuvchi dastur: tayyor shablonlar, har bir hujjat holati, biriktirilgan fayllar, muddat eslatmalari, PDF/Excel eksport va topshirish papkasini bir bosishda yig'ish.
 

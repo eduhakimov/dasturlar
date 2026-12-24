@@ -1,6 +1,6 @@
 # Printer ulash
 
-**Printer Share** · Подключение принтеров · 3.2.0
+**Printer Share** · Подключение принтеров · 3.2.1
 
 Tashkilot tarmog'ida printerni bir kompyuterdan boshqalariga ulashish va ularga ulanish uchun dastur: server va mijozni sozlaydi, drayverni o'rnatadi, chop etish muammolarini aniqlaydi va tuzatadi. Printer Ulash 3.0 ning yangi, xavfsiz versiyasi.
 
