@@ -1,6 +1,6 @@
 # Ish vaqti hisobchisi
 
-**Work Time Tracker** · Учёт рабочего времени · 1.0.3
+**Work Time Tracker** · Учёт рабочего времени · 1.0.4
 
 Kompyuterda qaysi dasturda qancha vaqt ishlaganingizni avtomatik hisoblaydi: Photoshop, After Effects, AutoCAD, o'yinlar va boshqalar. Kunlik vaqt chizig'i, kategoriyalar, unumdorlik bahosi, maqsadlar va Excel/PDF hisobotlar. Internet kerak emas, ma'lumotlar faqat kompyuteringizda saqlanadi.
 

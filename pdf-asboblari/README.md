@@ -1,6 +1,6 @@
 # PDF asboblari
 
-**PDF Tools** · Инструменты PDF · 1.0.3
+**PDF Tools** · Инструменты PDF · 1.0.4
 
 PDF fayllar bilan ishlash uchun oflayn asboblar to'plami: sahifalarni ajratish va o'chirish, birlashtirish, bo'lish, siqish, aylantirish, rasmga va rasmdan konvertatsiya, sahifa raqamlari, suv belgisi, parol va boshqalar.
 

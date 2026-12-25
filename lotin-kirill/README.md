@@ -1,6 +1,6 @@
 # Lotin-kirill konvertori
 
-**Uzbek Latin-Cyrillic Converter** · Конвертер латиница-кириллица · 1.0.3
+**Uzbek Latin-Cyrillic Converter** · Конвертер латиница-кириллица · 1.0.4
 
 O'zbek matnini uch yozuv orasida o'giruvchi dastur: rasmiy lotin (oʻ, gʻ, ʼ to'g'ri belgilar bilan), kirill va "yangi lotin" (Ş, Ç, Ğ). Matn, .docx (formatlash saqlanadi), .txt, .srt fayllar va butun papkalar.
 

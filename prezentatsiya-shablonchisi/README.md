@@ -1,6 +1,6 @@
 # Prezentatsiya shablonchisi
 
-**Slide Outline Builder** · Конструктор презентаций · 1.0.3
+**Slide Outline Builder** · Конструктор презентаций · 1.0.4
 
 Oddiy matnli rejadan PowerPoint (.pptx) taqdimot yasaydi: 7 ta tayyor mavzu, titul, bo'lim, ikki ustunli, rasmli, iqtibos va yakuniy slaydlar, ma'ruzachi izohlari, jonli ko'rinish. Dars, BMI himoyasi va ilmiy maqola shablonlari bilan.
 

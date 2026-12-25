@@ -1,6 +1,6 @@
 # Ommaviy nom o'zgartiruvchi
 
-**Batch Renamer** · Пакетное переименование · 1.0.3
+**Batch Renamer** · Пакетное переименование · 1.0.4
 
 Ko'p fayl va papkalarni qoidalar asosida qayta nomlash dasturi. Natija oldindan ko'rsatiladi, ziddiyatlar aniqlanadi, har bir amalni bekor qilish mumkin. O'zbek kirill va lotin yozuvlari orasida transliteratsiya qiladi.
 

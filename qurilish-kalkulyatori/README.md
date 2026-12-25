@@ -1,6 +1,6 @@
 # Qurilish kalkulyatori
 
-**Construction Calculator** · Строительный калькулятор · 1.0.3
+**Construction Calculator** · Строительный калькулятор · 1.0.4
 
 Qurilish materiallari kalkulyatori: g'isht devor, beton, armatura, bo'yoq, plitka/laminat, suvoq/styajka va tom uchun materiallar miqdori va narxi. Barcha natijalar bitta smetaga yig'iladi va Excel yoki PDF ga eksport qilinadi.
 

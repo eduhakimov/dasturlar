@@ -1,6 +1,6 @@
 # Proyekt papkasi yaratuvchi
 
-**Project Folder Builder** · Создание папок проекта · 1.0.3
+**Project Folder Builder** · Создание папок проекта · 1.0.4
 
 Yangi loyiha uchun standart papkalar tuzilmasini bir bosishda yaratadi. After Effects, Premiere Pro, Photoshop, CorelDRAW, Cinema 4D, AutoCAD, mijoz buyurtmasi va kurs ishi uchun tayyor shablonlar, o'z shablonlaringiz uchun muharrir.
 

@@ -1,6 +1,6 @@
 # O'chirish uchun menejeri
 
-**To-Delete Manager** · Менеджер удаления · 1.0.3
+**To-Delete Manager** · Менеджер удаления · 1.0.4
 
 Keraksiz fayllar uchun kutish papkasi. Fayllarni shu papkaga tashlang: dastur ular qachon kelganini yozib boradi va belgilangan muddatdan keyin (standart 30 kun) Savatga yuboradi. O'chirishdan oldin eslatadi, istalgan faylni asl joyiga qaytarish mumkin.
 

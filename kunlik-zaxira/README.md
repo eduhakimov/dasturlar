@@ -1,6 +1,6 @@
 # Kunlik zaxira
 
-**Daily Backup** · Ежедневный бэкап · 1.1.3
+**Daily Backup** · Ежедневный бэкап · 1.1.4
 
 Papkalarni boshqa diskka, fleshkaga yoki tarmoq papkasiga jadval bo'yicha zaxiralaydi. Ko'zgu nusxa, sanali versiyalar va ZIP arxiv rejimlari, tekshiruv va tiklash.
 
