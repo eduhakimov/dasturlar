@@ -1,6 +1,6 @@
 # Disk tahlilchisi
 
-**Disk Analyzer** · Анализатор дисков · 1.0.3
+**Disk Analyzer** · Анализатор дисков · 1.0.4
 
 Disk va papkalarda joyni nima egallayotganini ko'rsatadi: papkalar xaritasi, eng katta va eski fayllar, fayl turlari statistikasi, kesh va vaqtinchalik fayllarni Savatga tozalash.
 

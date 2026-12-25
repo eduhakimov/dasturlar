@@ -1,6 +1,6 @@
 # Diagnostika hisoboti
 
-**PC Diagnostic Report** · Отчёт о диагностике ПК · 1.0.3
+**PC Diagnostic Report** · Отчёт о диагностике ПК · 1.0.4
 
 Kompyuter servis markazlari uchun: protsessor, xotira, disklar (SMART), batareya, Windows aktivatsiyasi va drayverlarni tekshiradi, sog'liq bahosini chiqaradi va mijozga PDF hisobot tayyorlaydi.
 

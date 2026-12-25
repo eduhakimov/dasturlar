@@ -1,6 +1,6 @@
 # Dars jadvali va deadline eslatuvchisi
 
-**Timetable & Deadline Reminder** · Расписание занятий и напоминания о сроках · 1.0.3
+**Timetable & Deadline Reminder** · Расписание занятий и напоминания о сроках · 1.0.4
 
 O'qituvchi uchun haftalik dars jadvali: para vaqtlari, toq/juft haftalar, xona va guruhlar, rangli hafta to'ri, bugungi darslar, vazifalar va muddatlar. Dars boshlanishi va muddatlar oldidan Windows bildirishnomasi chiqaradi.
 

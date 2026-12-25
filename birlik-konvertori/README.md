@@ -1,6 +1,6 @@
 # Birlik konvertori
 
-**Unit Converter** · Конвертер единиц · 1.0.3
+**Unit Converter** · Конвертер единиц · 1.0.4
 
 Qurilish, muhandislik va kundalik hisob-kitoblar uchun o'lchov birliklarini o'tkazuvchi dastur: uzunlik, maydon, hajm, massa, bosim, kuch, harorat va armatura massasi jadvali.
 

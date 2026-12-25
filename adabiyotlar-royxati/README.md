@@ -1,6 +1,6 @@
 # Adabiyotlar ro'yxati generatori
 
-**Bibliography Generator** · Генератор списка литературы · 1.0.3
+**Bibliography Generator** · Генератор списка литературы · 1.0.4
 
 Bitiruv ishi, dissertatsiya va maqolalar uchun foydalanilgan adabiyotlar ro'yxatini tuzadi: GOST R 7.0.5-2008, GOST R 7.0.100-2018, OAK, APA 7, MLA 9, Chicago uslublari, o'zbek tezislariga xos guruhlab saralash, Word va matn eksporti. Internetsiz ishlaydi.
 

@@ -1,1 +1,1 @@
-0c8787e094910a0e6e5a61256cff14a75437d3489a40677c9d4d4541847be27c  BootableUsbYordamchisi.exe
+4ee7a2f7b73453c93719779a543b4b5cb4ea30ba9139a7ba6e4380e924b27c08  BootableUsbYordamchisi.exe

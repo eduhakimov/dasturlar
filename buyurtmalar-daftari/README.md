@@ -1,6 +1,6 @@
 # Mijoz buyurtmalari daftari
 
-**Client Orders Journal** · Журнал заказов клиентов · 1.0.3
+**Client Orders Journal** · Журнал заказов клиентов · 1.0.4
 
 Frilanser dizayner uchun buyurtmalar daftari: mijozlar, buyurtmalar, oldindan to'lov va to'lovlar, muddatlar, qarzlar va oylik daromad. Excel eksport va PDF hisob-faktura.
 

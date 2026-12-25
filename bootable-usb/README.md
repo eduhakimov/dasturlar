@@ -1,6 +1,6 @@
 # Bootable USB yordamchisi
 
-**Bootable USB Helper** · Помощник загрузочных USB · 1.0.3
+**Bootable USB Helper** · Помощник загрузочных USB · 1.0.4
 
 Windows yoki Linux ISO faylidan yuklanadigan USB fleshka yaratish uchun 3 qadamli usta. Papkadan ISO yaratadi va ISO nazorat summasini (SHA-256, SHA-1, MD5) tekshiradi. Ro'yxatda faqat olinadigan USB disklar chiqadi, yozishdan oldin bir necha marta tasdiq so'raladi.
 
