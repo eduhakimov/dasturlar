@@ -1,1 +1,2 @@
 a6ce9a5c89c229bca7c0830c58c1c00d255c67fab43d689834ba6f54d6a1bdd1  IshVaqti.exe
+8a3a36326dc2445297f40dddb0c1c421ccdcb066898ece3c17c1f62a5955be30  IshVaqti-ornatgich.exe

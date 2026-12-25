@@ -4,7 +4,7 @@
 
 Kompyuterdagi Python yoki Node.js Discord botini boshqarish paneli. Botni konsol oynasisiz ishga tushiradi, jurnalini jonli ko'rsatadi, CPU va RAM ni kuzatadi, qulasa qayta ishga tushiradi. JSON ma'lumot fayllarini tahrirlash, loglarni ko'rish va yordamchi skriptlarni ishga tushirish ham bor.
 
-[**DiscordBotPanel.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-discord-bot-panel.html)
+[**O'rnatish: DiscordBotPanel-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel-ornatgich.exe) · [**O'rnatmasdan ishlatish: DiscordBotPanel.exe**](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-discord-bot-panel.html)
 
 ![Discord bot boshqaruv paneli](1.webp)
 ![Discord bot boshqaruv paneli](2.webp)
@@ -23,8 +23,8 @@ Kompyuterdagi Python yoki Node.js Discord botini boshqarish paneli. Botni konsol
 
 ## O'rnatish
 
-1. [DiscordBotPanel.exe](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [DiscordBotPanel-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel-ornatgich.exe) (o'rnatgich) yoki [DiscordBotPanel.exe](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - token.txt, .env и другие секретные файлы не открываются и не показываются
 - Узбекский, русский и английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [DiscordBotPanel-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [DiscordBotPanel.exe](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ A control panel for a local Python or Node.js Discord bot. It runs the bot witho
 - token.txt, .env and other secret files are never opened or shown
 - Uzbek, Russian and English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [DiscordBotPanel-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [DiscordBotPanel.exe](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel.exe) runs without installation.
 
 ## Litsenziya
 

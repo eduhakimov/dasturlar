@@ -4,7 +4,7 @@
 
 Pomodoro taymeri: fokus va tanaffuslarni boshqaradi, ish vaqtida chalg'ituvchi dasturlar va saytlarni bloklaydi, kunlik statistika yuritadi.
 
-[**FokusRejimi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-fokus-rejimi.html)
+[**O'rnatish: FokusRejimi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi-ornatgich.exe) · [**O'rnatmasdan ishlatish: FokusRejimi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-fokus-rejimi.html)
 
 ![Fokus rejimi](1.webp)
 ![Fokus rejimi](2.webp)
@@ -22,8 +22,8 @@ Pomodoro taymeri: fokus va tanaffuslarni boshqaradi, ish vaqtida chalg'ituvchi d
 
 ## O'rnatish
 
-1. [FokusRejimi.exe](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [FokusRejimi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi-ornatgich.exe) (o'rnatgich) yoki [FokusRejimi.exe](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Оставшееся время в области уведомлений
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [FokusRejimi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [FokusRejimi.exe](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ A Pomodoro timer that alternates focus and breaks, blocks distracting apps and w
 - Remaining time shown in the notification area
 - Uzbek, Russian and English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [FokusRejimi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [FokusRejimi.exe](https://github.com/eduhakimov/dasturlar/raw/main/fokus-rejimi/FokusRejimi.exe) runs without installation.
 
 ## Litsenziya
 

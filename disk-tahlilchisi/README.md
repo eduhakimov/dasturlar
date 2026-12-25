@@ -4,7 +4,7 @@
 
 Disk va papkalarda joyni nima egallayotganini ko'rsatadi: papkalar xaritasi, eng katta va eski fayllar, fayl turlari statistikasi, kesh va vaqtinchalik fayllarni Savatga tozalash.
 
-[**DiskTahlilchisi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-disk-tahlilchisi.html)
+[**O'rnatish: DiskTahlilchisi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi-ornatgich.exe) · [**O'rnatmasdan ishlatish: DiskTahlilchisi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-disk-tahlilchisi.html)
 
 ![Disk tahlilchisi](1.webp)
 ![Disk tahlilchisi](2.webp)
@@ -23,8 +23,8 @@ Disk va papkalarda joyni nima egallayotganini ko'rsatadi: papkalar xaritasi, eng
 
 ## O'rnatish
 
-1. [DiskTahlilchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [DiskTahlilchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi-ornatgich.exe) (o'rnatgich) yoki [DiskTahlilchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Удаление только в Корзину и с подтверждением
 - Отчёт в HTML и CSV
 
-Запустите загруженный файл, установка не нужна.
+Установщик [DiskTahlilchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [DiskTahlilchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ Shows what takes up space on drives and in folders: a folder map, the largest an
 - Deletion only to the Recycle Bin, with confirmation
 - HTML and CSV reports
 
-Run the downloaded file, no installation is needed.
+The installer [DiskTahlilchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [DiskTahlilchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi.exe) runs without installation.
 
 ## Litsenziya
 

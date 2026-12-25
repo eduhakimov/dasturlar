@@ -1,6 +1,6 @@
 # Dars jadvali va deadline eslatuvchisi
 
-**Timetable & Deadline Reminder** · Расписание занятий и напоминания о сроках · 1.1.0
+**Timetable & Deadline Reminder** · Расписание занятий и напоминания о сроках · 1.2.0
 
 O'qituvchi uchun haftalik dars jadvali: para vaqtlari, toq/juft haftalar, xona va guruhlar, rangli hafta to'ri, bugungi darslar, vazifalar va muddatlar. Dars boshlanishi va muddatlar oldidan Windows bildirishnomasi chiqaradi.
 
@@ -12,7 +12,7 @@ O'qituvchi uchun haftalik dars jadvali: para vaqtlari, toq/juft haftalar, xona v
 ## Imkoniyatlar
 
 - Para vaqtlari o'zi hisoblanadi: boshlanish vaqti, davomiylik, abet, katta va kechki tanaffuslar
-- Ish stoli vidjeti: kunning darslari ish stolida turadi, joyi, o'lchami va ko'rinishi sozlanadi
+- Ish stoli vidjeti: 1 kun, 3 kun yoki butun hafta; joyi, rangi, shaffofligi, shrifti va o'lchami sozlanadi
 - Toq/juft hafta: semestr boshidan hafta raqami avtomatik
 - Rangli hafta to'ri: fan, turi (ma'ruza, amaliy, laboratoriya, seminar), xona, guruh
 - Bugun sahifasi: keyingi darsgacha qolgan vaqt va bugungi vazifalar
@@ -38,7 +38,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 Недельное расписание для преподавателя: время пар, чётные/нечётные недели, аудитории и группы, цветная сетка недели, занятия на сегодня, задачи и сроки. Перед началом пары и перед сроками показывает уведомления Windows.
 
 - Время пар рассчитывается само: начало, длительность, обед, большой и вечерние перерывы
-- Виджет рабочего стола: занятия дня всегда на виду, место, размер и вид настраиваются
+- Виджет рабочего стола: 1 день, 3 дня или вся неделя; место, цвет, прозрачность, шрифт и размер настраиваются
 - Чётные/нечётные недели: номер недели от начала семестра
 - Цветная сетка недели: предмет, тип (лекция, практика, лабораторная, семинар), аудитория, группа
 - Страница «Сегодня»: время до следующей пары и задачи на сегодня
@@ -54,7 +54,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 A weekly timetable for lecturers: class periods, odd/even weeks, rooms and groups, a colour week grid, today's classes, tasks and deadlines. Shows Windows notifications before classes start and before deadlines.
 
 - Period times worked out for you: start, length, lunch, long and evening breaks
-- Desktop widget: the day's classes on your desktop, with adjustable place, size and look
+- Desktop widget: 1 day, 3 days or the whole week, with your own place, colours, transparency, font and size
 - Odd/even weeks: week number counted from the semester start
 - Colour week grid: subject, type (lecture, practical, lab, seminar), room, group
 - Today page: time to the next class and tasks due today

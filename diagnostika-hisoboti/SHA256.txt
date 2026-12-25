@@ -1,1 +1,2 @@
 abeca9147e1b6c9d6cae017656737bfff11b75c8f77949560540f0906356ee84  DiagnostikaHisoboti.exe
+6bf7f2df3dff79d37a33f15361cd8f9af0e3c709b5f19eb2706a96b3160f1202  DiagnostikaHisoboti-ornatgich.exe

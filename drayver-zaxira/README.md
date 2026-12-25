@@ -4,7 +4,7 @@
 
 Windows'ni qayta o'rnatishdan oldin uchinchi tomon drayverlarini sinflar bo'yicha papkalarga eksport qiladi, manifest va ZIP arxiv yaratadi, keyin ularni bir bosishda qayta o'rnatadi.
 
-[**DrayverZaxira.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-drayver-zaxira.html)
+[**O'rnatish: DrayverZaxira-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira-ornatgich.exe) · [**O'rnatmasdan ishlatish: DrayverZaxira.exe**](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-drayver-zaxira.html)
 
 ![Drayver zaxiralovchi](1.webp)
 ![Drayver zaxiralovchi](2.webp)
@@ -23,8 +23,8 @@ Windows'ni qayta o'rnatishdan oldin uchinchi tomon drayverlarini sinflar bo'yich
 
 ## O'rnatish
 
-1. [DrayverZaxira.exe](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [DrayverZaxira-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira-ornatgich.exe) (o'rnatgich) yoki [DrayverZaxira.exe](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Проверка прав администратора и перезапуск
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [DrayverZaxira-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [DrayverZaxira.exe](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ Before reinstalling Windows, exports third-party drivers into class folders with
 - Administrator rights check and restart
 - Uzbek, Russian and English interface; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [DrayverZaxira-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [DrayverZaxira.exe](https://github.com/eduhakimov/dasturlar/raw/main/drayver-zaxira/DrayverZaxira.exe) runs without installation.
 
 ## Litsenziya
 

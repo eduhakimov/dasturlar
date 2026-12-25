@@ -4,7 +4,7 @@
 
 Kompyuter servis markazlari uchun: protsessor, xotira, disklar (SMART), batareya, Windows aktivatsiyasi va drayverlarni tekshiradi, sog'liq bahosini chiqaradi va mijozga PDF hisobot tayyorlaydi.
 
-[**DiagnostikaHisoboti.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-diagnostika-hisoboti.html)
+[**O'rnatish: DiagnostikaHisoboti-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti-ornatgich.exe) · [**O'rnatmasdan ishlatish: DiagnostikaHisoboti.exe**](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-diagnostika-hisoboti.html)
 
 ![Diagnostika hisoboti](1.webp)
 ![Diagnostika hisoboti](2.webp)
@@ -23,8 +23,8 @@ Kompyuter servis markazlari uchun: protsessor, xotira, disklar (SMART), batareya
 
 ## O'rnatish
 
-1. [DiagnostikaHisoboti.exe](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [DiagnostikaHisoboti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti-ornatgich.exe) (o'rnatgich) yoki [DiagnostikaHisoboti.exe](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Работает только на чтение, интернет не нужен
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [DiagnostikaHisoboti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [DiagnostikaHisoboti.exe](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ For computer service shops: checks CPU, memory, disks (SMART), battery, Windows 
 - Read-only, works offline
 - Uzbek, Russian and English interface; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [DiagnostikaHisoboti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [DiagnostikaHisoboti.exe](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti.exe) runs without installation.
 
 ## Litsenziya
 

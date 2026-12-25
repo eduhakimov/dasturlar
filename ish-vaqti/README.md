@@ -4,7 +4,7 @@
 
 Kompyuterda qaysi dasturda qancha vaqt ishlaganingizni avtomatik hisoblaydi: Photoshop, After Effects, AutoCAD, o'yinlar va boshqalar. Kunlik vaqt chizig'i, kategoriyalar, unumdorlik bahosi, maqsadlar va Excel/PDF hisobotlar. Internet kerak emas, ma'lumotlar faqat kompyuteringizda saqlanadi.
 
-[**IshVaqti.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-ish-vaqti.html)
+[**O'rnatish: IshVaqti-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti-ornatgich.exe) · [**O'rnatmasdan ishlatish: IshVaqti.exe**](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-ish-vaqti.html)
 
 ![Ish vaqti hisobchisi](1.webp)
 ![Ish vaqti hisobchisi](2.webp)
@@ -22,8 +22,8 @@ Kompyuterda qaysi dasturda qancha vaqt ishlaganingizni avtomatik hisoblaydi: Pho
 
 ## O'rnatish
 
-1. [IshVaqti.exe](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [IshVaqti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti-ornatgich.exe) (o'rnatgich) yoki [IshVaqti.exe](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Можно не сохранять заголовки окон, исключать программы, ставить паузу
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [IshVaqti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [IshVaqti.exe](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Automatically records how much time you spend in each program: Photoshop, After 
 - Option to skip window titles, excluded apps, pause
 - Uzbek, Russian, English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [IshVaqti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [IshVaqti.exe](https://github.com/eduhakimov/dasturlar/raw/main/ish-vaqti/IshVaqti.exe) runs without installation.
 
 ## Litsenziya
 

@@ -1,1 +1,2 @@
 68da95e38c3fe07cce1712b03d77414643972631af7b4e9f9e571636961f7c96  DiscordBotPanel.exe
+02e3a166b4c497a8335685ffacd16870dba3bb4591c9fedd6a93bfd774586ee0  DiscordBotPanel-ornatgich.exe

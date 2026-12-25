@@ -1,1 +1,2 @@
 94d6ba87d827d6dd5526c220a6e0471eaa25ea17adc7af6f2c1115b4e391c97e  DrayverZaxira.exe
+93326b59bc59aeca17de2107c655ee4f6493c1c1e05353b5c562f8777ac0e95d  DrayverZaxira-ornatgich.exe

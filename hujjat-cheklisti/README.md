@@ -4,7 +4,7 @@
 
 Stipendiya, grant, konferensiya, attestatsiya va xorijga safar uchun hujjat paketlarini kuzatuvchi dastur: tayyor shablonlar, har bir hujjat holati, biriktirilgan fayllar, muddat eslatmalari, PDF/Excel eksport va topshirish papkasini bir bosishda yig'ish.
 
-[**HujjatCheklisti.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-hujjat-cheklisti.html)
+[**O'rnatish: HujjatCheklisti-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti-ornatgich.exe) · [**O'rnatmasdan ishlatish: HujjatCheklisti.exe**](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-hujjat-cheklisti.html)
 
 ![Stipendiya va hujjat chek-listi](1.webp)
 ![Stipendiya va hujjat chek-listi](2.webp)
@@ -22,8 +22,8 @@ Stipendiya, grant, konferensiya, attestatsiya va xorijga safar uchun hujjat pake
 
 ## O'rnatish
 
-1. [HujjatCheklisti.exe](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [HujjatCheklisti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti-ornatgich.exe) (o'rnatgich) yoki [HujjatCheklisti.exe](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Сбор всех файлов с нумерацией в одну папку
 - Узбекский, русский, английский; светлая и тёмная тема; полностью офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [HujjatCheklisti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [HujjatCheklisti.exe](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Track document packages for scholarships, grants, conferences, attestation and t
 - Collect all files, numbered, into one folder
 - Uzbek, Russian, English; light and dark themes; fully offline
 
-Run the downloaded file, no installation is needed.
+The installer [HujjatCheklisti-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [HujjatCheklisti.exe](https://github.com/eduhakimov/dasturlar/raw/main/hujjat-cheklisti/HujjatCheklisti.exe) runs without installation.
 
 ## Litsenziya
 
