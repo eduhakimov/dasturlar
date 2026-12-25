@@ -4,7 +4,7 @@
 
 Xonalar eksplikatsiyasini tuzish uchun dastur: qavatlar va xonalar, turli shakllar (to'rtburchak, G-simon, trapetsiya, doira, koordinatali ko'pburchak) bo'yicha maydon, perimetr, hajm va devor maydoni. Umumiy, yashash va foydali maydon jami; Excel, PDF, DXF eksport.
 
-[**XonaMaydoni.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-xona-maydoni.html)
+[**O'rnatish: XonaMaydoni-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni-ornatgich.exe) · [**O'rnatmasdan ishlatish: XonaMaydoni.exe**](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-xona-maydoni.html)
 
 ![Xona maydoni hisobchisi](1.webp)
 ![Xona maydoni hisobchisi](2.webp)
@@ -21,8 +21,8 @@ Xonalar eksplikatsiyasini tuzish uchun dastur: qavatlar va xonalar, turli shakll
 
 ## O'rnatish
 
-1. [XonaMaydoni.exe](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [XonaMaydoni-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni-ornatgich.exe) (o'rnatgich) yoki [XonaMaydoni.exe](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -43,7 +43,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Экспликация: Excel, PDF, таблица DXF для AutoCAD и копирование в буфер
 - Сохранение проекта в .json, список последних файлов
 
-Запустите загруженный файл, установка не нужна.
+Установщик [XonaMaydoni-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [XonaMaydoni.exe](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni.exe) запускается без установки.
 
 ## English
 
@@ -57,7 +57,7 @@ A room schedule tool: floors and rooms, area for several shapes (rectangle, L-sh
 - Room schedule export: Excel, PDF, DXF table for AutoCAD, clipboard
 - Projects saved as .json, recent files list
 
-Run the downloaded file, no installation is needed.
+The installer [XonaMaydoni-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [XonaMaydoni.exe](https://github.com/eduhakimov/dasturlar/raw/main/xona-maydoni/XonaMaydoni.exe) runs without installation.
 
 ## Litsenziya
 

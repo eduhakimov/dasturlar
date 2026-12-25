@@ -4,7 +4,7 @@
 
 Kompyuter ustalari uchun: o'rnatuvchilar papkasidagi dasturlarni turini aniqlab, jim (silent) rejimda ketma-ket o'rnatadi; profillar, jurnal va Windows'ni tez sozlash bilan.
 
-[**YangiKompyuter.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-yangi-kompyuter.html)
+[**O'rnatish: YangiKompyuter-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter-ornatgich.exe) · [**O'rnatmasdan ishlatish: YangiKompyuter.exe**](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-yangi-kompyuter.html)
 
 ![Yangi kompyuter o'rnatuvchisi](1.webp)
 ![Yangi kompyuter o'rnatuvchisi](2.webp)
@@ -23,8 +23,8 @@ Kompyuter ustalari uchun: o'rnatuvchilar papkasidagi dasturlarni turini aniqlab,
 
 ## O'rnatish
 
-1. [YangiKompyuter.exe](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [YangiKompyuter-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter-ornatgich.exe) (o'rnatgich) yoki [YangiKompyuter.exe](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Тестовый режим (dry-run), проверка прав администратора
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [YangiKompyuter-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [YangiKompyuter.exe](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ For PC technicians: detects installer types in your setup folder and installs pr
 - Dry-run mode, administrator rights check
 - Uzbek, Russian and English interface; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [YangiKompyuter-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [YangiKompyuter.exe](https://github.com/eduhakimov/dasturlar/raw/main/yangi-kompyuter/YangiKompyuter.exe) runs without installation.
 
 ## Litsenziya
 

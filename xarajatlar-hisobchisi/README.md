@@ -4,7 +4,7 @@
 
 Shaxsiy moliya dasturi: naqd pul, Humo, Uzcard va dollar hisoblari, daromad va xarajatlar toifalar bo'yicha, so'm, dollar va rublda qo'lda kiritiladigan kurs bilan, oylik byudjet, qarzlar, doimiy to'lovlar, grafiklar, Excel/CSV eksport va zaxira nusxa. Internetsiz ishlaydi.
 
-[**XarajatlarHisobchisi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-xarajatlar-hisobchisi.html)
+[**O'rnatish: XarajatlarHisobchisi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi-ornatgich.exe) · [**O'rnatmasdan ishlatish: XarajatlarHisobchisi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-xarajatlar-hisobchisi.html)
 
 ![Shaxsiy xarajatlar hisobchisi](1.webp)
 ![Shaxsiy xarajatlar hisobchisi](2.webp)
@@ -22,8 +22,8 @@ Shaxsiy moliya dasturi: naqd pul, Humo, Uzcard va dollar hisoblari, daromad va x
 
 ## O'rnatish
 
-1. [XarajatlarHisobchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [XarajatlarHisobchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi-ornatgich.exe) (o'rnatgich) yoki [XarajatlarHisobchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Долги (дал/взял), частичные возвраты; регулярные платежи
 - Поиск и фильтры, экспорт в Excel и CSV, резервная копия и восстановление
 
-Запустите загруженный файл, установка не нужна.
+Установщик [XarajatlarHisobchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [XarajatlarHisobchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Personal finance tracker: cash, Humo and Uzcard cards, US dollars; income and sp
 - Debts (lent/borrowed) with partial repayments; recurring payments
 - Search and filters, Excel and CSV export, backup and restore
 
-Run the downloaded file, no installation is needed.
+The installer [XarajatlarHisobchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [XarajatlarHisobchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/xarajatlar-hisobchisi/XarajatlarHisobchisi.exe) runs without installation.
 
 ## Litsenziya
 

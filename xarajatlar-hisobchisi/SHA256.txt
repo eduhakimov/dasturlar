@@ -1,1 +1,2 @@
 6c113103cd1ece32d45e7bf96739b8a3e97d6215a8b1ba173c1721744dd69c70  XarajatlarHisobchisi.exe
+878950f03ec1fb16940a3de21c446e09c09aa0f7345ac674e7760763f405dcbd  XarajatlarHisobchisi-ornatgich.exe

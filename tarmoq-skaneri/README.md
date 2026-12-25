@@ -4,7 +4,7 @@
 
 Mahalliy tarmoqdagi qurilmalarni topadi: IP, MAC, ishlab chiqaruvchi (offline baza), nom, ochiq portlar va qurilma turi (kamera, printer, router, kompyuter). Skanerlarni saqlash va taqqoslash, Wake-on-LAN, ping, traceroute va DNS.
 
-[**TarmoqSkaneri.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-tarmoq-skaneri.html)
+[**O'rnatish: TarmoqSkaneri-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri-ornatgich.exe) · [**O'rnatmasdan ishlatish: TarmoqSkaneri.exe**](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-tarmoq-skaneri.html)
 
 ![Tarmoq skaneri](1.webp)
 ![Tarmoq skaneri](2.webp)
@@ -24,8 +24,8 @@ Mahalliy tarmoqdagi qurilmalarni topadi: IP, MAC, ishlab chiqaruvchi (offline ba
 
 ## O'rnatish
 
-1. [TarmoqSkaneri.exe](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [TarmoqSkaneri-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri-ornatgich.exe) (o'rnatgich) yoki [TarmoqSkaneri.exe](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -49,7 +49,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Wake-on-LAN, ping, traceroute, DNS, внешний IP
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [TarmoqSkaneri-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [TarmoqSkaneri.exe](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri.exe) запускается без установки.
 
 ## English
 
@@ -66,7 +66,7 @@ Finds devices on the local network: IP, MAC, vendor (offline database), name, op
 - Wake-on-LAN, ping, traceroute, DNS, public IP
 - Uzbek, Russian, English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [TarmoqSkaneri-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [TarmoqSkaneri.exe](https://github.com/eduhakimov/dasturlar/raw/main/tarmoq-skaneri/TarmoqSkaneri.exe) runs without installation.
 
 ## Litsenziya
 

@@ -4,7 +4,7 @@
 
 Bir xil fayllarni, o'xshash rasmlarni va zaxira nusxalarni (Backup_of_*.cdr, "copy", "(1)") topadi. Ortiqchasini Savatga yuboradi, boshqa papkaga ko'chiradi yoki qattiq havola bilan almashtiradi.
 
-[**TakroriyFayllar.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-takroriy-fayllar.html)
+[**O'rnatish: TakroriyFayllar-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar-ornatgich.exe) · [**O'rnatmasdan ishlatish: TakroriyFayllar.exe**](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-takroriy-fayllar.html)
 
 ![Takroriy fayl topuvchi](1.webp)
 ![Takroriy fayl topuvchi](2.webp)
@@ -22,8 +22,8 @@ Bir xil fayllarni, o'xshash rasmlarni va zaxira nusxalarni (Backup_of_*.cdr, "co
 
 ## O'rnatish
 
-1. [TakroriyFayllar.exe](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [TakroriyFayllar-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar-ornatgich.exe) (o'rnatgich) yoki [TakroriyFayllar.exe](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Журнал действий, экспорт в CSV
 - Узбекский, русский и английский; светлая и тёмная тема; работает без интернета
 
-Запустите загруженный файл, установка не нужна.
+Установщик [TakroriyFayllar-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [TakroriyFayllar.exe](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Finds identical files, similar images and backup copies (Backup_of_*.cdr, "copy"
 - Action log and CSV export
 - Uzbek, Russian and English; light and dark themes; works offline
 
-Run the downloaded file, no installation is needed.
+The installer [TakroriyFayllar-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [TakroriyFayllar.exe](https://github.com/eduhakimov/dasturlar/raw/main/takroriy-fayllar/TakroriyFayllar.exe) runs without installation.
 
 ## Litsenziya
 
