@@ -1,17 +1,18 @@
 # Dars jadvali va deadline eslatuvchisi
 
-**Timetable & Deadline Reminder** · Расписание занятий и напоминания о сроках · 1.0.4
+**Timetable & Deadline Reminder** · Расписание занятий и напоминания о сроках · 1.1.0
 
 O'qituvchi uchun haftalik dars jadvali: para vaqtlari, toq/juft haftalar, xona va guruhlar, rangli hafta to'ri, bugungi darslar, vazifalar va muddatlar. Dars boshlanishi va muddatlar oldidan Windows bildirishnomasi chiqaradi.
 
-[**DarsJadvali.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-dars-jadvali.html)
+[**O'rnatish: DarsJadvali-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali-ornatgich.exe) · [**O'rnatmasdan ishlatish: DarsJadvali.exe**](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-dars-jadvali.html)
 
 ![Dars jadvali va deadline eslatuvchisi](1.webp)
 ![Dars jadvali va deadline eslatuvchisi](2.webp)
 
 ## Imkoniyatlar
 
-- Para vaqtlari sozlanadi (8:30–9:50 ...), ish kunlari tanlanadi
+- Para vaqtlari o'zi hisoblanadi: boshlanish vaqti, davomiylik, abet, katta va kechki tanaffuslar
+- Ish stoli vidjeti: kunning darslari ish stolida turadi, joyi, o'lchami va ko'rinishi sozlanadi
 - Toq/juft hafta: semestr boshidan hafta raqami avtomatik
 - Rangli hafta to'ri: fan, turi (ma'ruza, amaliy, laboratoriya, seminar), xona, guruh
 - Bugun sahifasi: keyingi darsgacha qolgan vaqt va bugungi vazifalar
@@ -22,8 +23,8 @@ O'qituvchi uchun haftalik dars jadvali: para vaqtlari, toq/juft haftalar, xona v
 
 ## O'rnatish
 
-1. [DarsJadvali.exe](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [DarsJadvali-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali-ornatgich.exe) (o'rnatgich) yoki [DarsJadvali.exe](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -36,7 +37,8 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 
 Недельное расписание для преподавателя: время пар, чётные/нечётные недели, аудитории и группы, цветная сетка недели, занятия на сегодня, задачи и сроки. Перед началом пары и перед сроками показывает уведомления Windows.
 
-- Настраиваемое время пар (8:30–9:50 ...) и рабочие дни
+- Время пар рассчитывается само: начало, длительность, обед, большой и вечерние перерывы
+- Виджет рабочего стола: занятия дня всегда на виду, место, размер и вид настраиваются
 - Чётные/нечётные недели: номер недели от начала семестра
 - Цветная сетка недели: предмет, тип (лекция, практика, лабораторная, семинар), аудитория, группа
 - Страница «Сегодня»: время до следующей пары и задачи на сегодня
@@ -45,13 +47,14 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Экспорт расписания в PDF и PNG, печать; импорт/экспорт JSON
 - Узбекский, русский, английский; светлая и тёмная тема; офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [DarsJadvali-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [DarsJadvali.exe](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali.exe) запускается без установки.
 
 ## English
 
 A weekly timetable for lecturers: class periods, odd/even weeks, rooms and groups, a colour week grid, today's classes, tasks and deadlines. Shows Windows notifications before classes start and before deadlines.
 
-- Configurable class periods (8:30–9:50 ...) and working days
+- Period times worked out for you: start, length, lunch, long and evening breaks
+- Desktop widget: the day's classes on your desktop, with adjustable place, size and look
 - Odd/even weeks: week number counted from the semester start
 - Colour week grid: subject, type (lecture, practical, lab, seminar), room, group
 - Today page: time to the next class and tasks due today
@@ -60,7 +63,7 @@ A weekly timetable for lecturers: class periods, odd/even weeks, rooms and group
 - Export timetable to PDF and PNG, print; JSON import/export
 - Uzbek, Russian, English; light and dark themes; offline
 
-Run the downloaded file, no installation is needed.
+The installer [DarsJadvali-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [DarsJadvali.exe](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali.exe) runs without installation.
 
 ## Litsenziya
 

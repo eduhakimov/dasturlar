@@ -12,7 +12,7 @@ Bahtiyorjon Hakimovning Windows uchun bepul dasturlari. Hammasi o'zbek, rus va i
 | [Birlik konvertori](birlik-konvertori/) | 1.0.4 | [BirlikKonvertori.exe](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori.exe) |
 | [Bootable USB yordamchisi](bootable-usb/) | 1.0.4 | [BootableUsbYordamchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi.exe) |
 | [Chizma ramkasi va shtamp](chizma-shtamp/) | 1.0.4 | [ChizmaShtamp.exe](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp.exe) |
-| [Dars jadvali va deadline eslatuvchisi](dars-jadvali/) | 1.0.4 | [DarsJadvali.exe](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali.exe) |
+| [Dars jadvali va deadline eslatuvchisi](dars-jadvali/) | 1.1.0 | [O'rnatish](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali-ornatgich.exe) · [O'rnatmasdan ishlatish](https://github.com/eduhakimov/dasturlar/raw/main/dars-jadvali/DarsJadvali.exe) |
 | [Diagnostika hisoboti](diagnostika-hisoboti/) | 1.0.4 | [DiagnostikaHisoboti.exe](https://github.com/eduhakimov/dasturlar/raw/main/diagnostika-hisoboti/DiagnostikaHisoboti.exe) |
 | [Discord bot boshqaruv paneli](discord-bot-panel/) | 1.0.4 | [DiscordBotPanel.exe](https://github.com/eduhakimov/dasturlar/raw/main/discord-bot-panel/DiscordBotPanel.exe) |
 | [Disk tahlilchisi](disk-tahlilchisi/) | 1.0.4 | [DiskTahlilchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/disk-tahlilchisi/DiskTahlilchisi.exe) |
