@@ -1,6 +1,6 @@
 # Ovozli yordamchi
 
-**Voice Assistant** · Голосовой помощник · 1.0.3
+**Voice Assistant** · Голосовой помощник · 1.0.4
 
 Windows uchun internetsiz ishlaydigan ovozli yordamchi: o'zbek, rus va ingliz tilida aytilgan buyruq bo'yicha dasturlar va papkalarni ochadi, Google'da qidiradi, ovozni boshqaradi, skrinshot oladi, taymer va eslatma qo'yadi, kompyuterni qulflaydi yoki belgilangan vaqtda o'chiradi.
 
