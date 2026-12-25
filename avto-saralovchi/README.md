@@ -4,7 +4,7 @@
 
 Yuklamalar, Ish stoli va boshqa papkalardagi fayllarni qoidalar bo'yicha toifa papkalariga taqsimlaydi: 1. Dizayn, 2. Rasmlar, 3. Video, 4. Hujjatlar va hokazo. Avval ko'rib chiqish, keyin saralash; har bir amalni bir bosishda qaytarish mumkin.
 
-[**AvtoSaralovchi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-avto-saralovchi.html)
+[**O'rnatish: AvtoSaralovchi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi-ornatgich.exe) · [**O'rnatmasdan ishlatish: AvtoSaralovchi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-avto-saralovchi.html)
 
 ![Avto-saralovchi](1.webp)
 ![Avto-saralovchi](2.webp)
@@ -22,8 +22,8 @@ Yuklamalar, Ish stoli va boshqa papkalardagi fayllarni qoidalar bo'yicha toifa p
 
 ## O'rnatish
 
-1. [AvtoSaralovchi.exe](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [AvtoSaralovchi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi-ornatgich.exe) (o'rnatgich) yoki [AvtoSaralovchi.exe](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Фоновое наблюдение (в трее), журнал действий и отмена одним щелчком
 - Узбекский, русский, английский; светлая и тёмная тема; полностью офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [AvtoSaralovchi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [AvtoSaralovchi.exe](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Moves files from Downloads, Desktop and other folders into category folders by r
 - Background watching from the tray, activity log and one-click undo
 - Uzbek, Russian, English; light and dark themes; fully offline
 
-Run the downloaded file, no installation is needed.
+The installer [AvtoSaralovchi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [AvtoSaralovchi.exe](https://github.com/eduhakimov/dasturlar/raw/main/avto-saralovchi/AvtoSaralovchi.exe) runs without installation.
 
 ## Litsenziya
 

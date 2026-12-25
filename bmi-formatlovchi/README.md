@@ -4,7 +4,7 @@
 
 Bitiruv malakaviy ishi (.docx) ni OTM talablari bo'yicha tekshiradi va formatlaydi: hoshiyalar, shrift, qator oralig'i, xatboshi, sarlavhalar, mundarija, sahifa raqamlari, bo'sh qatorlar va apostroflar. Asl fayl o'zgarmaydi.
 
-[**BMIFormatlovchi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-bmi-formatlovchi.html)
+[**O'rnatish: BMIFormatlovchi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi-ornatgich.exe) · [**O'rnatmasdan ishlatish: BMIFormatlovchi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-bmi-formatlovchi.html)
 
 ![BMI formatlovchi](1.webp)
 ![BMI formatlovchi](2.webp)
@@ -22,8 +22,8 @@ Bitiruv malakaviy ishi (.docx) ni OTM talablari bo'yicha tekshiradi va formatlay
 
 ## O'rnatish
 
-1. [BMIFormatlovchi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [BMIFormatlovchi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi-ornatgich.exe) (o'rnatgich) yoki [BMIFormatlovchi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Проверка нумерации таблиц и рисунков
 - Узбекский, русский, английский; светлая и тёмная тема; полностью офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [BMIFormatlovchi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [BMIFormatlovchi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Checks and formats a graduation thesis (.docx) to university requirements: margi
 - Checks table and figure numbering
 - Uzbek, Russian, English; light and dark themes; fully offline
 
-Run the downloaded file, no installation is needed.
+The installer [BMIFormatlovchi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [BMIFormatlovchi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bmi-formatlovchi/BMIFormatlovchi.exe) runs without installation.
 
 ## Litsenziya
 

@@ -4,7 +4,7 @@
 
 Windows yoki Linux ISO faylidan yuklanadigan USB fleshka yaratish uchun 3 qadamli usta. Papkadan ISO yaratadi va ISO nazorat summasini (SHA-256, SHA-1, MD5) tekshiradi. Ro'yxatda faqat olinadigan USB disklar chiqadi, yozishdan oldin bir necha marta tasdiq so'raladi.
 
-[**BootableUsbYordamchisi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-bootable-usb.html)
+[**O'rnatish: BootableUsbYordamchisi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi-ornatgich.exe) · [**O'rnatmasdan ishlatish: BootableUsbYordamchisi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-bootable-usb.html)
 
 ![Bootable USB yordamchisi](1.webp)
 ![Bootable USB yordamchisi](2.webp)
@@ -23,8 +23,8 @@ Windows yoki Linux ISO faylidan yuklanadigan USB fleshka yaratish uchun 3 qadaml
 
 ## O'rnatish
 
-1. [BootableUsbYordamchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [BootableUsbYordamchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi-ornatgich.exe) (o'rnatgich) yoki [BootableUsbYordamchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Проверка контрольных сумм SHA-256, SHA-1 и MD5
 - Узбекский, русский и английский; светлая и тёмная тема; работает без интернета
 
-Запустите загруженный файл, установка не нужна.
+Установщик [BootableUsbYordamchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [BootableUsbYordamchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ A 3-step wizard that makes a bootable USB drive from a Windows or Linux ISO. It 
 - SHA-256, SHA-1 and MD5 checksum verification
 - Uzbek, Russian and English; light and dark themes; works offline
 
-Run the downloaded file, no installation is needed.
+The installer [BootableUsbYordamchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [BootableUsbYordamchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/bootable-usb/BootableUsbYordamchisi.exe) runs without installation.
 
 ## Litsenziya
 

@@ -1,1 +1,2 @@
 ca8c21f960f9de0b5643d8e1dfa8bcc7d5502ee23def9a19dd29b09385248b5a  AvtoSaralovchi.exe
+2061f2970a8cfbf3a39c03713eed8ffa9873e0a9fdd53914f86e4481c904ba8c  AvtoSaralovchi-ornatgich.exe

@@ -1,1 +1,2 @@
 ea801c28a6f648b5c852b1e04ee9ff558356bac3a4e70f31b592ea50c34b4f56  BirlikKonvertori.exe
+c6e90aefa1e50a7e9fe3d01649079ef76bee84cc05dbe740cf2bcc8ff74c9488  BirlikKonvertori-ornatgich.exe

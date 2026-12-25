@@ -4,7 +4,7 @@
 
 Frilanser dizayner uchun buyurtmalar daftari: mijozlar, buyurtmalar, oldindan to'lov va to'lovlar, muddatlar, qarzlar va oylik daromad. Excel eksport va PDF hisob-faktura.
 
-[**BuyurtmalarDaftari.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-buyurtmalar-daftari.html)
+[**O'rnatish: BuyurtmalarDaftari-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari-ornatgich.exe) · [**O'rnatmasdan ishlatish: BuyurtmalarDaftari.exe**](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-buyurtmalar-daftari.html)
 
 ![Mijoz buyurtmalari daftari](1.webp)
 ![Mijoz buyurtmalari daftari](2.webp)
@@ -22,8 +22,8 @@ Frilanser dizayner uchun buyurtmalar daftari: mijozlar, buyurtmalar, oldindan to
 
 ## O'rnatish
 
-1. [BuyurtmalarDaftari.exe](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [BuyurtmalarDaftari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari-ornatgich.exe) (o'rnatgich) yoki [BuyurtmalarDaftari.exe](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Экспорт в Excel, счёт в PDF (с именем дизайнера)
 - Данные хранятся локально в SQLite; интернет не нужен
 
-Запустите загруженный файл, установка не нужна.
+Установщик [BuyurtmalarDaftari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [BuyurtmalarDaftari.exe](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ An order journal for freelance designers: clients, orders, prepayments and payme
 - Excel export and PDF invoices with the designer's name
 - Data stays on your computer in SQLite; no internet needed
 
-Run the downloaded file, no installation is needed.
+The installer [BuyurtmalarDaftari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [BuyurtmalarDaftari.exe](https://github.com/eduhakimov/dasturlar/raw/main/buyurtmalar-daftari/BuyurtmalarDaftari.exe) runs without installation.
 
 ## Litsenziya
 

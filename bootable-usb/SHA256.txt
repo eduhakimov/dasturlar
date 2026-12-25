@@ -1,1 +1,2 @@
 4ee7a2f7b73453c93719779a543b4b5cb4ea30ba9139a7ba6e4380e924b27c08  BootableUsbYordamchisi.exe
+89b6576c2344bb7f12ea1c89d325ae98bc8fa6a648e736369e2fbd39f84198ce  BootableUsbYordamchisi-ornatgich.exe

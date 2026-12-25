@@ -4,7 +4,7 @@
 
 GOST 2.104 (1-shakl, 185×55 mm) bo'yicha chizma ramkasi va asosiy yozuvni to'ldiruvchi dastur. A4–A0 formatlar, varaqlar ro'yxatidan ko'p sahifali PDF, har bir varaq uchun DXF va AutoCAD uchun AutoLISP fayl yaratadi.
 
-[**ChizmaShtamp.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-chizma-shtamp.html)
+[**O'rnatish: ChizmaShtamp-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp-ornatgich.exe) · [**O'rnatmasdan ishlatish: ChizmaShtamp.exe**](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-chizma-shtamp.html)
 
 ![Chizma ramkasi va shtamp](1.webp)
 ![Chizma ramkasi va shtamp](2.webp)
@@ -21,8 +21,8 @@ GOST 2.104 (1-shakl, 185×55 mm) bo'yicha chizma ramkasi va asosiy yozuvni to'ld
 
 ## O'rnatish
 
-1. [ChizmaShtamp.exe](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [ChizmaShtamp-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp-ornatgich.exe) (o'rnatgich) yoki [ChizmaShtamp.exe](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -43,7 +43,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Несколько профилей студентов для преподавателя
 - Шрифт ISOCPEUR (тип Б по ГОСТ), иначе Arial Narrow
 
-Запустите загруженный файл, установка не нужна.
+Установщик [ChizmaShtamp-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [ChizmaShtamp.exe](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp.exe) запускается без установки.
 
 ## English
 
@@ -57,7 +57,7 @@ Creates drawing frames with a GOST 2.104 title block (form 1, 185×55 mm). Forma
 - Several student profiles for teachers
 - ISOCPEUR font (GOST type B), falls back to Arial Narrow
 
-Run the downloaded file, no installation is needed.
+The installer [ChizmaShtamp-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [ChizmaShtamp.exe](https://github.com/eduhakimov/dasturlar/raw/main/chizma-shtamp/ChizmaShtamp.exe) runs without installation.
 
 ## Litsenziya
 

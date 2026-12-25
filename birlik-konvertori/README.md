@@ -4,7 +4,7 @@
 
 Qurilish, muhandislik va kundalik hisob-kitoblar uchun o'lchov birliklarini o'tkazuvchi dastur: uzunlik, maydon, hajm, massa, bosim, kuch, harorat va armatura massasi jadvali.
 
-[**BirlikKonvertori.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-birlik-konvertori.html)
+[**O'rnatish: BirlikKonvertori-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori-ornatgich.exe) · [**O'rnatmasdan ishlatish: BirlikKonvertori.exe**](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-birlik-konvertori.html)
 
 ![Birlik konvertori](1.webp)
 ![Birlik konvertori](2.webp)
@@ -21,8 +21,8 @@ Qurilish, muhandislik va kundalik hisob-kitoblar uchun o'lchov birliklarini o'tk
 
 ## O'rnatish
 
-1. [BirlikKonvertori.exe](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [BirlikKonvertori-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori-ornatgich.exe) (o'rnatgich) yoki [BirlikKonvertori.exe](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -43,7 +43,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - История расчётов и экспорт в CSV
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [BirlikKonvertori-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [BirlikKonvertori.exe](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori.exe) запускается без установки.
 
 ## English
 
@@ -57,7 +57,7 @@ A unit conversion tool for construction, engineering and everyday calculations: 
 - Calculation history and CSV export
 - Uzbek, Russian, English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [BirlikKonvertori-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [BirlikKonvertori.exe](https://github.com/eduhakimov/dasturlar/raw/main/birlik-konvertori/BirlikKonvertori.exe) runs without installation.
 
 ## Litsenziya
 

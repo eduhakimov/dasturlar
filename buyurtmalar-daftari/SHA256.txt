@@ -1,1 +1,2 @@
 caf35207bbc7a87fc4867677793275d6d5e23f3b5226ad8a4bab7e68ec6d94b8  BuyurtmalarDaftari.exe
+fe1220e8597346e9be2e52f1e029765dbe742f196eb9ebc87dd4ec5210df41c7  BuyurtmalarDaftari-ornatgich.exe

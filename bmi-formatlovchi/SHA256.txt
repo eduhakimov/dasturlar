@@ -1,1 +1,2 @@
 56792d6c3ac4824fa8a0bc0ff484a2e31b3614ede2cba4539ebc407c7d4ffe09  BMIFormatlovchi.exe
+08b6f6d86842d5ba53506c3ea7f7b530f6c8ba13b82c30ce520f88685eef4b47  BMIFormatlovchi-ornatgich.exe

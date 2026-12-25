@@ -4,7 +4,7 @@
 
 Bitiruv ishi, dissertatsiya va maqolalar uchun foydalanilgan adabiyotlar ro'yxatini tuzadi: GOST R 7.0.5-2008, GOST R 7.0.100-2018, OAK, APA 7, MLA 9, Chicago uslublari, o'zbek tezislariga xos guruhlab saralash, Word va matn eksporti. Internetsiz ishlaydi.
 
-[**AdabiyotlarRoyxati.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-adabiyotlar-royxati.html)
+[**O'rnatish: AdabiyotlarRoyxati-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati-ornatgich.exe) · [**O'rnatmasdan ishlatish: AdabiyotlarRoyxati.exe**](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-adabiyotlar-royxati.html)
 
 ![Adabiyotlar ro'yxati generatori](1.webp)
 ![Adabiyotlar ro'yxati generatori](2.webp)
@@ -22,8 +22,8 @@ Bitiruv ishi, dissertatsiya va maqolalar uchun foydalanilgan adabiyotlar ro'yxat
 
 ## O'rnatish
 
-1. [AdabiyotlarRoyxati.exe](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [AdabiyotlarRoyxati-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati-ornatgich.exe) (o'rnatgich) yoki [AdabiyotlarRoyxati.exe](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Несколько списков (проектов), поиск дубликатов
 - Узбекский, русский, английский; светлая и тёмная тема; офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [AdabiyotlarRoyxati-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [AdabiyotlarRoyxati.exe](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Builds reference lists for theses, dissertations and papers: GOST R 7.0.5-2008, 
 - Multiple lists (projects), duplicate detection
 - Uzbek, Russian, English; light and dark themes; offline
 
-Run the downloaded file, no installation is needed.
+The installer [AdabiyotlarRoyxati-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [AdabiyotlarRoyxati.exe](https://github.com/eduhakimov/dasturlar/raw/main/adabiyotlar-royxati/AdabiyotlarRoyxati.exe) runs without installation.
 
 ## Litsenziya
 
