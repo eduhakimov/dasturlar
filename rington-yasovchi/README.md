@@ -1,6 +1,6 @@
 # Rington yasovchi
 
-**Ringtone Maker** · Создание рингтонов · 1.0.3
+**Ringtone Maker** · Создание рингтонов · 1.0.4
 
 Istalgan qo'shiqdan telefon uchun rington yasaydi: to'lqin shaklida bo'lakni belgilang, tinglang, sekin kirish va so'nishni sozlang, iPhone (.m4r) va Android (.mp3, .ogg) uchun saqlang. To'liq offline.
 

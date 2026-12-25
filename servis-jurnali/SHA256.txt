@@ -1,1 +1,1 @@
-2ff8829d25222342688b1944e15aaac7fc35ddfb7d377cd7d4ccb40b4087d459  ServisJurnali.exe
+4c1fcd855952db8341b815a66c185e772625ef485fe42837cb7adce69a8aae6a  ServisJurnali.exe

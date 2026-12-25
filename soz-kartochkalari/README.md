@@ -1,6 +1,6 @@
 # Inglizcha so'z kartochkalari
 
-**English Flashcards** · Карточки английских слов · 1.0.3
+**English Flashcards** · Карточки английских слов · 1.0.4
 
 Inglizcha so'zlarni kartochkalar orqali yodlash dasturi: SM-2 takrorlash algoritmi, to'rt xil mashq (kartochka, yozish, test, tinglash), Windows ovozi bilan offline talaffuz, kunlik maqsad, seriya va statistika. 550 so'zli uchta tayyor to'plam bilan.
 

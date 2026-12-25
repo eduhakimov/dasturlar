@@ -1,6 +1,6 @@
 # Skan hujjatlar arxivi
 
-**Scan Archive** · Архив сканированных документов · 1.0.3
+**Scan Archive** · Архив сканированных документов · 1.0.4
 
 Skanlar, foto va PDF hujjatlar uchun oflayn arxiv: matnni aniqlash (Tesseract OCR, o'zbek lotin/kirill, rus, ingliz), to'liq matnli qidiruv, turlar, teglar, sanalar, qidiriladigan PDF eksporti va zaxira nusxa.
 

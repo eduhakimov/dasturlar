@@ -1,6 +1,6 @@
 # FFmpeg qobig'i
 
-**FFmpeg Shell** · Оболочка FFmpeg · 1.0.3
+**FFmpeg Shell** · Оболочка FFmpeg · 1.0.4
 
 FFmpeg uchun qulay oyna: videoni siqish, Telegram, Instagram Reels, YouTube va WhatsApp uchun tayyorlash, formatni o'zgartirish, ovozni ajratish, GIF, kesish, burish, birlashtirish va kadrlarni olish. Navbat, jarayon foizi va taxminiy hajm bilan. To'liq offline.
 

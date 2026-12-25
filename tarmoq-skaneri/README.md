@@ -1,6 +1,6 @@
 # Tarmoq skaneri
 
-**Network Scanner** · Сканер сети · 1.1.3
+**Network Scanner** · Сканер сети · 1.1.4
 
 Mahalliy tarmoqdagi qurilmalarni topadi: IP, MAC, ishlab chiqaruvchi (offline baza), nom, ochiq portlar va qurilma turi (kamera, printer, router, kompyuter). Skanerlarni saqlash va taqqoslash, Wake-on-LAN, ping, traceroute va DNS.
 

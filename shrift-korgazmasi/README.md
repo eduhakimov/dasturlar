@@ -1,6 +1,6 @@
 # Shrift ko'rgazmasi
 
-**Font Showcase** · Просмотр шрифтов · 1.0.3
+**Font Showcase** · Просмотр шрифтов · 1.0.4
 
 O'rnatilgan shriftlarni ko'rish va taqqoslash. Har bir shriftda o'zbek lotin (ʻ ʼ) va kirill (Ў Қ Ғ Ҳ) harflari bor-yo'qligi avtomatik tekshiriladi.
 

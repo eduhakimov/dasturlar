@@ -1,6 +1,6 @@
 # Shaxsiy xarajatlar hisobchisi
 
-**Personal Expense Tracker** · Учёт личных расходов · 1.0.3
+**Personal Expense Tracker** · Учёт личных расходов · 1.0.4
 
 Shaxsiy moliya dasturi: naqd pul, Humo, Uzcard va dollar hisoblari, daromad va xarajatlar toifalar bo'yicha, so'm, dollar va rublda qo'lda kiritiladigan kurs bilan, oylik byudjet, qarzlar, doimiy to'lovlar, grafiklar, Excel/CSV eksport va zaxira nusxa. Internetsiz ishlaydi.
 
