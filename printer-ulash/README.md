@@ -4,7 +4,7 @@
 
 Tashkilot tarmog'ida printerni bir kompyuterdan boshqalariga ulashish va ularga ulanish uchun dastur: server va mijozni sozlaydi, drayverni o'rnatadi, chop etish muammolarini aniqlaydi va tuzatadi. Printer Ulash 3.0 ning yangi, xavfsiz versiyasi.
 
-[**PrinterUlash.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-printer-ulash.html)
+[**O'rnatish: PrinterUlash-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash-ornatgich.exe) · [**O'rnatmasdan ishlatish: PrinterUlash.exe**](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-printer-ulash.html)
 
 ![Printer ulash](1.webp)
 ![Printer ulash](2.webp)
@@ -22,8 +22,8 @@ Tashkilot tarmog'ida printerni bir kompyuterdan boshqalariga ulashish va ularga 
 
 ## O'rnatish
 
-1. [PrinterUlash.exe](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [PrinterUlash-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash-ornatgich.exe) (o'rnatgich) yoki [PrinterUlash.exe](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Пароли зашифрованы Windows DPAPI; брандмауэр открывается только для локальной частной сети
 - Узбекский, русский, английский; светлая и тёмная тема; полностью офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [PrinterUlash-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [PrinterUlash.exe](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Shares printers across an office network and connects other computers to them: s
 - Passwords are protected with Windows DPAPI; the firewall is opened only for the local private network
 - Uzbek, Russian, English; light and dark themes; fully offline
 
-Run the downloaded file, no installation is needed.
+The installer [PrinterUlash-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [PrinterUlash.exe](https://github.com/eduhakimov/dasturlar/raw/main/printer-ulash/PrinterUlash.exe) runs without installation.
 
 ## Litsenziya
 

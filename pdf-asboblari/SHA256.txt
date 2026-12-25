@@ -1,1 +1,2 @@
 1d399088e4e88fbf098c62cbbd19ae387455f5fa04effe1449aaa2db508991b1  PdfAsboblari.exe
+a9dc7cc8636ad4145e74da937c10cc10ce8bd85c1542eaadaa957da468540dc8  PdfAsboblari-ornatgich.exe

@@ -4,7 +4,7 @@
 
 Ko'p fayl va papkalarni qoidalar asosida qayta nomlash dasturi. Natija oldindan ko'rsatiladi, ziddiyatlar aniqlanadi, har bir amalni bekor qilish mumkin. O'zbek kirill va lotin yozuvlari orasida transliteratsiya qiladi.
 
-[**OmmaviyNom.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-ommaviy-nom.html)
+[**O'rnatish: OmmaviyNom-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom-ornatgich.exe) · [**O'rnatmasdan ishlatish: OmmaviyNom.exe**](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-ommaviy-nom.html)
 
 ![Ommaviy nom o'zgartiruvchi](1.webp)
 ![Ommaviy nom o'zgartiruvchi](2.webp)
@@ -21,8 +21,8 @@ Ko'p fayl va papkalarni qoidalar asosida qayta nomlash dasturi. Natija oldindan 
 
 ## O'rnatish
 
-1. [OmmaviyNom.exe](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [OmmaviyNom-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom-ornatgich.exe) (o'rnatgich) yoki [OmmaviyNom.exe](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -43,7 +43,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Двухэтапное переименование, автоматический откат при ошибке, история и отмена
 - Пресеты; узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [OmmaviyNom-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [OmmaviyNom.exe](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom.exe) запускается без установки.
 
 ## English
 
@@ -57,7 +57,7 @@ Rename many files and folders using a stack of rules. The result is shown before
 - Two-step renaming, automatic rollback on error, history and undo
 - Presets; Uzbek, Russian, English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [OmmaviyNom-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [OmmaviyNom.exe](https://github.com/eduhakimov/dasturlar/raw/main/ommaviy-nom/OmmaviyNom.exe) runs without installation.
 
 ## Litsenziya
 

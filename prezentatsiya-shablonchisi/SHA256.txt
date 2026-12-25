@@ -1,1 +1,2 @@
 596ed420b780ea601882324348e93864043986078908d7ffe7a0dc3dd5bb81bb  PrezentatsiyaShablonchisi.exe
+8494f366678d3f29d5f3e998273cc5e1a28218b1874475030d7b03298d2013a3  PrezentatsiyaShablonchisi-ornatgich.exe

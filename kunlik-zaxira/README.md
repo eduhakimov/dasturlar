@@ -4,7 +4,7 @@
 
 Papkalarni boshqa diskka, fleshkaga yoki tarmoq papkasiga jadval bo'yicha zaxiralaydi. Ko'zgu nusxa, sanali versiyalar va ZIP arxiv rejimlari, tekshiruv va tiklash.
 
-[**KunlikZaxira.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-kunlik-zaxira.html)
+[**O'rnatish: KunlikZaxira-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira-ornatgich.exe) · [**O'rnatmasdan ishlatish: KunlikZaxira.exe**](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-kunlik-zaxira.html)
 
 ![Kunlik zaxira](1.webp)
 ![Kunlik zaxira](2.webp)
@@ -25,8 +25,8 @@ Papkalarni boshqa diskka, fleshkaga yoki tarmoq papkasiga jadval bo'yicha zaxira
 
 ## O'rnatish
 
-1. [KunlikZaxira.exe](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [KunlikZaxira-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira-ornatgich.exe) (o'rnatgich) yoki [KunlikZaxira.exe](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -51,7 +51,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - История, значок в трее и уведомления
 - Занятые файлы пропускаются и выводятся списком
 
-Запустите загруженный файл, установка не нужна.
+Установщик [KunlikZaxira-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [KunlikZaxira.exe](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira.exe) запускается без установки.
 
 ## English
 
@@ -69,7 +69,7 @@ Scheduled backup of folders to another disk, a USB drive or a network share. Mir
 - History, tray icon and notifications
 - Files in use are skipped and listed
 
-Run the downloaded file, no installation is needed.
+The installer [KunlikZaxira-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [KunlikZaxira.exe](https://github.com/eduhakimov/dasturlar/raw/main/kunlik-zaxira/KunlikZaxira.exe) runs without installation.
 
 ## Litsenziya
 

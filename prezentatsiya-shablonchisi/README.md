@@ -4,7 +4,7 @@
 
 Oddiy matnli rejadan PowerPoint (.pptx) taqdimot yasaydi: 7 ta tayyor mavzu, titul, bo'lim, ikki ustunli, rasmli, iqtibos va yakuniy slaydlar, ma'ruzachi izohlari, jonli ko'rinish. Dars, BMI himoyasi va ilmiy maqola shablonlari bilan.
 
-[**PrezentatsiyaShablonchisi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-prezentatsiya-shablonchisi.html)
+[**O'rnatish: PrezentatsiyaShablonchisi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi-ornatgich.exe) · [**O'rnatmasdan ishlatish: PrezentatsiyaShablonchisi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-prezentatsiya-shablonchisi.html)
 
 ![Prezentatsiya shablonchisi](1.webp)
 ![Prezentatsiya shablonchisi](2.webp)
@@ -22,8 +22,8 @@ Oddiy matnli rejadan PowerPoint (.pptx) taqdimot yasaydi: 7 ta tayyor mavzu, tit
 
 ## O'rnatish
 
-1. [PrezentatsiyaShablonchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [PrezentatsiyaShablonchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi-ornatgich.exe) (o'rnatgich) yoki [PrezentatsiyaShablonchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Результат состоит из обычных фигур и текста, редактируемых в PowerPoint
 - Узбекский, русский, английский; светлая и тёмная тема; офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [PrezentatsiyaShablonchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [PrezentatsiyaShablonchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Turns a plain-text outline into a PowerPoint (.pptx) deck: 7 built-in themes, ti
 - Output uses plain shapes and text that stay editable in PowerPoint
 - Uzbek, Russian, English; light and dark themes; offline
 
-Run the downloaded file, no installation is needed.
+The installer [PrezentatsiyaShablonchisi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [PrezentatsiyaShablonchisi.exe](https://github.com/eduhakimov/dasturlar/raw/main/prezentatsiya-shablonchisi/PrezentatsiyaShablonchisi.exe) runs without installation.
 
 ## Litsenziya
 

@@ -1,1 +1,2 @@
 5a482ad77ad2d4ba69e0e653c67f4aa11b3f71ba9ce12ab4b408f2cd80a8875b  PrinterUlash.exe
+f456e4c031369b94dea20550ebb7063b6d112e0c2912d835fe17cbdc47fb565f  PrinterUlash-ornatgich.exe

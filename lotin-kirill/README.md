@@ -4,7 +4,7 @@
 
 O'zbek matnini uch yozuv orasida o'giruvchi dastur: rasmiy lotin (oʻ, gʻ, ʼ to'g'ri belgilar bilan), kirill va "yangi lotin" (Ş, Ç, Ğ). Matn, .docx (formatlash saqlanadi), .txt, .srt fayllar va butun papkalar.
 
-[**LotinKirill.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-lotin-kirill.html)
+[**O'rnatish: LotinKirill-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill-ornatgich.exe) · [**O'rnatmasdan ishlatish: LotinKirill.exe**](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-lotin-kirill.html)
 
 ![Lotin-kirill konvertori](1.webp)
 ![Lotin-kirill konvertori](2.webp)
@@ -22,8 +22,8 @@ O'zbek matnini uch yozuv orasida o'giruvchi dastur: rasmiy lotin (oʻ, gʻ, ʼ t
 
 ## O'rnatish
 
-1. [LotinKirill.exe](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [LotinKirill-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill-ornatgich.exe) (o'rnatgich) yoki [LotinKirill.exe](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Настраиваемая таблица новой латиницы (проект 2021 г. и другие варианты)
 - Узбекский, русский, английский; светлая и тёмная тема; полностью офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [LotinKirill-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [LotinKirill.exe](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Converts Uzbek text between three scripts: official Latin (with proper oʻ, gʻ,
 - Configurable new-Latin table (2021 draft and other variants)
 - Uzbek, Russian, English; light and dark themes; fully offline
 
-Run the downloaded file, no installation is needed.
+The installer [LotinKirill-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [LotinKirill.exe](https://github.com/eduhakimov/dasturlar/raw/main/lotin-kirill/LotinKirill.exe) runs without installation.
 
 ## Litsenziya
 

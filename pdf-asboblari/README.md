@@ -4,7 +4,7 @@
 
 PDF fayllar bilan ishlash uchun oflayn asboblar to'plami: sahifalarni ajratish va o'chirish, birlashtirish, bo'lish, siqish, aylantirish, rasmga va rasmdan konvertatsiya, sahifa raqamlari, suv belgisi, parol va boshqalar.
 
-[**PdfAsboblari.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-pdf-asboblari.html)
+[**O'rnatish: PdfAsboblari-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari-ornatgich.exe) · [**O'rnatmasdan ishlatish: PdfAsboblari.exe**](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-pdf-asboblari.html)
 
 ![PDF asboblari](1.webp)
 ![PDF asboblari](2.webp)
@@ -24,8 +24,8 @@ PDF fayllar bilan ishlash uchun oflayn asboblar to'plami: sahifalarni ajratish v
 
 ## O'rnatish
 
-1. [PdfAsboblari.exe](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [PdfAsboblari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari-ornatgich.exe) (o'rnatgich) yoki [PdfAsboblari.exe](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -49,7 +49,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Исходный файл никогда не перезаписывается; пакетная обработка
 - Полностью офлайн; узбекский, русский, английский
 
-Запустите загруженный файл, установка не нужна.
+Установщик [PdfAsboblari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [PdfAsboblari.exe](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari.exe) запускается без установки.
 
 ## English
 
@@ -66,7 +66,7 @@ An offline PDF toolkit: extract and delete pages, merge, split, compress, rotate
 - Source files are never overwritten; batch processing
 - Fully offline; Uzbek, Russian, English
 
-Run the downloaded file, no installation is needed.
+The installer [PdfAsboblari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [PdfAsboblari.exe](https://github.com/eduhakimov/dasturlar/raw/main/pdf-asboblari/PdfAsboblari.exe) runs without installation.
 
 ## Litsenziya
 

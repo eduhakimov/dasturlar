@@ -1,1 +1,2 @@
 69228b9d67e052daa37751f2770fd401bd7f59a859dc21568702e6b5f3c6e643  OchirishMenejeri.exe
+dbac7dbaf55e9fa9e46cc381c6f482e558f78b9d4e4d0fa834d22ee11812efac  OchirishMenejeri-ornatgich.exe

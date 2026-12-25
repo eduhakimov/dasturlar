@@ -4,7 +4,7 @@
 
 Keraksiz fayllar uchun kutish papkasi. Fayllarni shu papkaga tashlang: dastur ular qachon kelganini yozib boradi va belgilangan muddatdan keyin (standart 30 kun) Savatga yuboradi. O'chirishdan oldin eslatadi, istalgan faylni asl joyiga qaytarish mumkin.
 
-[**OchirishMenejeri.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-ochirish-menejeri.html)
+[**O'rnatish: OchirishMenejeri-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri-ornatgich.exe) · [**O'rnatmasdan ishlatish: OchirishMenejeri.exe**](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-ochirish-menejeri.html)
 
 ![O'chirish uchun menejeri](1.webp)
 ![O'chirish uchun menejeri](2.webp)
@@ -23,8 +23,8 @@ Keraksiz fayllar uchun kutish papkasi. Fayllarni shu papkaga tashlang: dastur ul
 
 ## O'rnatish
 
-1. [OchirishMenejeri.exe](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [OchirishMenejeri-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri-ornatgich.exe) (o'rnatgich) yoki [OchirishMenejeri.exe](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Работает в трее, может запускаться вместе с Windows (по желанию)
 - Узбекский, русский и английский языки; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [OchirishMenejeri-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [OchirishMenejeri.exe](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ A holding folder for files you no longer need. Move files into it: the app recor
 - Runs in the tray, can start with Windows (optional)
 - Uzbek, Russian and English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [OchirishMenejeri-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [OchirishMenejeri.exe](https://github.com/eduhakimov/dasturlar/raw/main/ochirish-menejeri/OchirishMenejeri.exe) runs without installation.
 
 ## Litsenziya
 
