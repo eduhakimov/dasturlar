@@ -1,1 +1,2 @@
 3555b1e4fe2f32e941a61253613b0e0187266bbbe7d463c88515be8f9d8bd4f8  ShablonToldirgich.exe
+f2e4cc5190f131298413e5c26973dd9c75e585b6b66ed6c9497ddfc2625c47ae  ShablonToldirgich-ornatgich.exe

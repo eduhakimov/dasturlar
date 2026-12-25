@@ -1,1 +1,2 @@
 5fe78a702d8e344526edfcb753dc407796f5a34b7092d3cefac57902ad46b425  SozKartochkalari.exe
+48f2c378ff4aead5d7309aaf60d1f964431acefb6dc2513913ae61bb0758e762  SozKartochkalari-ornatgich.exe

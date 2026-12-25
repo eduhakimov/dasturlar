@@ -4,7 +4,7 @@
 
 Inglizcha so'zlarni kartochkalar orqali yodlash dasturi: SM-2 takrorlash algoritmi, to'rt xil mashq (kartochka, yozish, test, tinglash), Windows ovozi bilan offline talaffuz, kunlik maqsad, seriya va statistika. 550 so'zli uchta tayyor to'plam bilan.
 
-[**SozKartochkalari.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-soz-kartochkalari.html)
+[**O'rnatish: SozKartochkalari-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari-ornatgich.exe) · [**O'rnatmasdan ishlatish: SozKartochkalari.exe**](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-soz-kartochkalari.html)
 
 ![Inglizcha so'z kartochkalari](1.webp)
 ![Inglizcha so'z kartochkalari](2.webp)
@@ -22,8 +22,8 @@ Inglizcha so'zlarni kartochkalar orqali yodlash dasturi: SM-2 takrorlash algorit
 
 ## O'rnatish
 
-1. [SozKartochkalari.exe](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [SozKartochkalari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari-ornatgich.exe) (o'rnatgich) yoki [SozKartochkalari.exe](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Импорт/экспорт CSV, Excel и Anki TSV
 - Клавиатура: Пробел, 1–4, P, Enter
 
-Запустите загруженный файл, установка не нужна.
+Установщик [SozKartochkalari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [SozKartochkalari.exe](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Learn English words with flashcards: SM-2 spaced repetition, four study modes (f
 - CSV, Excel and Anki TSV import/export
 - Keyboard: Space, 1–4, P, Enter
 
-Run the downloaded file, no installation is needed.
+The installer [SozKartochkalari-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [SozKartochkalari.exe](https://github.com/eduhakimov/dasturlar/raw/main/soz-kartochkalari/SozKartochkalari.exe) runs without installation.
 
 ## Litsenziya
 

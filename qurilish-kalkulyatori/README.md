@@ -4,7 +4,7 @@
 
 Qurilish materiallari kalkulyatori: g'isht devor, beton, armatura, bo'yoq, plitka/laminat, suvoq/styajka va tom uchun materiallar miqdori va narxi. Barcha natijalar bitta smetaga yig'iladi va Excel yoki PDF ga eksport qilinadi.
 
-[**QurilishKalkulyatori.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-qurilish-kalkulyatori.html)
+[**O'rnatish: QurilishKalkulyatori-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori-ornatgich.exe) · [**O'rnatmasdan ishlatish: QurilishKalkulyatori.exe**](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-qurilish-kalkulyatori.html)
 
 ![Qurilish kalkulyatori](1.webp)
 ![Qurilish kalkulyatori](2.webp)
@@ -22,8 +22,8 @@ Qurilish materiallari kalkulyatori: g'isht devor, beton, armatura, bo'yoq, plitk
 
 ## O'rnatish
 
-1. [QurilishKalkulyatori.exe](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [QurilishKalkulyatori-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori-ornatgich.exe) (o'rnatgich) yoki [QurilishKalkulyatori.exe](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Все допущения (нормы расхода) показаны и редактируются
 - Узбекский, русский, английский; светлая и тёмная тема; полностью офлайн
 
-Запустите загруженный файл, установка не нужна.
+Установщик [QurilishKalkulyatori-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [QurilishKalkulyatori.exe](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Construction materials calculator: brick walls, concrete, rebar, paint, tiles/la
 - All assumptions (consumption rates) are shown and editable
 - Uzbek, Russian, English; light and dark themes; fully offline
 
-Run the downloaded file, no installation is needed.
+The installer [QurilishKalkulyatori-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [QurilishKalkulyatori.exe](https://github.com/eduhakimov/dasturlar/raw/main/qurilish-kalkulyatori/QurilishKalkulyatori.exe) runs without installation.
 
 ## Litsenziya
 

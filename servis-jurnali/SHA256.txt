@@ -1,1 +1,2 @@
 4c1fcd855952db8341b815a66c185e772625ef485fe42837cb7adce69a8aae6a  ServisJurnali.exe
+0d556effaac472ce3531e1c715acea770c4aa8696102dab10416f94f5c03fb42  ServisJurnali-ornatgich.exe

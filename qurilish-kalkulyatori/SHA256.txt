@@ -1,1 +1,2 @@
 ecbc8e18c7a76f691233e74ec834fe2fca8ebfda01591938f6aa3e0447c4cf9d  QurilishKalkulyatori.exe
+67ec25fe85963d6d4b1c9cc311d0aa14650bff0a732ab0ebc988def6039ade09  QurilishKalkulyatori-ornatgich.exe

@@ -4,7 +4,7 @@
 
 O'rnatilgan shriftlarni ko'rish va taqqoslash. Har bir shriftda o'zbek lotin (ʻ ʼ) va kirill (Ў Қ Ғ Ҳ) harflari bor-yo'qligi avtomatik tekshiriladi.
 
-[**ShriftKorgazmasi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-shrift-korgazmasi.html)
+[**O'rnatish: ShriftKorgazmasi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi-ornatgich.exe) · [**O'rnatmasdan ishlatish: ShriftKorgazmasi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-shrift-korgazmasi.html)
 
 ![Shrift ko'rgazmasi](1.webp)
 ![Shrift ko'rgazmasi](2.webp)
@@ -22,8 +22,8 @@ O'rnatilgan shriftlarni ko'rish va taqqoslash. Har bir shriftda o'zbek lotin (ʻ
 
 ## O'rnatish
 
-1. [ShriftKorgazmasi.exe](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [ShriftKorgazmasi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi-ornatgich.exe) (o'rnatgich) yoki [ShriftKorgazmasi.exe](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Быстро даже при 1000+ шрифтов (рисуются только видимые строки)
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [ShriftKorgazmasi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [ShriftKorgazmasi.exe](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Browse and compare installed fonts. Each font is automatically checked for Uzbek
 - Fast with 1000+ fonts (only visible rows are drawn)
 - Uzbek, Russian, English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [ShriftKorgazmasi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [ShriftKorgazmasi.exe](https://github.com/eduhakimov/dasturlar/raw/main/shrift-korgazmasi/ShriftKorgazmasi.exe) runs without installation.
 
 ## Litsenziya
 

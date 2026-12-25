@@ -4,7 +4,7 @@
 
 Word (.docx) shablonlarini saqlangan shaxsiy ma'lumotlar bilan to'ldiruvchi oflayn dastur: profillar, tayyor o'zbekcha arizalar, formatni saqlab to'ldirish, PDF va Excel'dan ommaviy yaratish.
 
-[**ShablonToldirgich.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-shablon-toldirgich.html)
+[**O'rnatish: ShablonToldirgich-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich-ornatgich.exe) · [**O'rnatmasdan ishlatish: ShablonToldirgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-shablon-toldirgich.html)
 
 ![Ariza va shablon to'ldirgich](1.webp)
 ![Ariza va shablon to'ldirgich](2.webp)
@@ -23,8 +23,8 @@ Word (.docx) shablonlarini saqlangan shaxsiy ma'lumotlar bilan to'ldiruvchi ofla
 
 ## O'rnatish
 
-1. [ShablonToldirgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [ShablonToldirgich-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich-ornatgich.exe) (o'rnatgich) yoki [ShablonToldirgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Библиотека шаблонов
 - Полностью офлайн; узбекский, русский, английский
 
-Запустите загруженный файл, установка не нужна.
+Установщик [ShablonToldirgich-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [ShablonToldirgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ An offline app that fills Word (.docx) templates with saved personal details: pr
 - Template library
 - Fully offline; Uzbek, Russian, English
 
-Run the downloaded file, no installation is needed.
+The installer [ShablonToldirgich-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [ShablonToldirgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/shablon-toldirgich/ShablonToldirgich.exe) runs without installation.
 
 ## Litsenziya
 

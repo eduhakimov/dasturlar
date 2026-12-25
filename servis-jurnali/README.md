@@ -4,7 +4,7 @@
 
 Kompyuter va texnika ta'mirlash ustaxonasi uchun jurnal: mijozlar, qurilmalar, buyurtmalar holati, ehtiyot qismlar, qabul kvitansiyasi va bajarilgan ishlar akti (PDF, QR kod), daromad ko'rsatkichlari, SMS matni va Excel eksport.
 
-[**ServisJurnali.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-servis-jurnali.html)
+[**O'rnatish: ServisJurnali-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali-ornatgich.exe) · [**O'rnatmasdan ishlatish: ServisJurnali.exe**](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-servis-jurnali.html)
 
 ![Servis jurnali](1.webp)
 ![Servis jurnali](2.webp)
@@ -23,8 +23,8 @@ Kompyuter va texnika ta'mirlash ustaxonasi uchun jurnal: mijozlar, qurilmalar, b
 
 ## O'rnatish
 
-1. [ServisJurnali.exe](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [ServisJurnali-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali-ornatgich.exe) (o'rnatgich) yoki [ServisJurnali.exe](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -47,7 +47,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Экспорт в Excel, резервная копия базы (в том числе автоматическая)
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [ServisJurnali-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [ServisJurnali.exe](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali.exe) запускается без установки.
 
 ## English
 
@@ -63,7 +63,7 @@ A journal for computer and electronics repair shops: clients, devices, order sta
 - Excel export and database backup (including automatic)
 - Uzbek, Russian and English interface; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [ServisJurnali-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [ServisJurnali.exe](https://github.com/eduhakimov/dasturlar/raw/main/servis-jurnali/ServisJurnali.exe) runs without installation.
 
 ## Litsenziya
 

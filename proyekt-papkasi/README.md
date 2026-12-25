@@ -4,7 +4,7 @@
 
 Yangi loyiha uchun standart papkalar tuzilmasini bir bosishda yaratadi. After Effects, Premiere Pro, Photoshop, CorelDRAW, Cinema 4D, AutoCAD, mijoz buyurtmasi va kurs ishi uchun tayyor shablonlar, o'z shablonlaringiz uchun muharrir.
 
-[**ProyektPapkasi.exe ni yuklab olish**](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-proyekt-papkasi.html)
+[**O'rnatish: ProyektPapkasi-ornatgich.exe**](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi-ornatgich.exe) · [**O'rnatmasdan ishlatish: ProyektPapkasi.exe**](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi.exe) · [Dastur sahifasi](https://eduhakimov.github.io/ishlar/d-proyekt-papkasi.html)
 
 ![Proyekt papkasi yaratuvchi](1.webp)
 ![Proyekt papkasi yaratuvchi](2.webp)
@@ -22,8 +22,8 @@ Yangi loyiha uchun standart papkalar tuzilmasini bir bosishda yaratadi. After Ef
 
 ## O'rnatish
 
-1. [ProyektPapkasi.exe](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi.exe) faylini yuklab oling.
-2. Yuklangan faylni ishga tushiring. O'rnatish kerak emas.
+1. [ProyektPapkasi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi-ornatgich.exe) (o'rnatgich) yoki [ProyektPapkasi.exe](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi.exe) (o'rnatmasdan ishlatiladigan bitta fayl) ni yuklab oling.
+2. O'rnatgich yorliqlarni qo'yadi va eski versiyani ustidan yangilaydi, administrator huquqi kerak emas. Ikkinchi fayl esa to'g'ridan to'g'ri ochiladi.
 3. Dasturda pullik raqamli imzo yo'q, shuning uchun Windows SmartScreen ogohlantirishi mumkin: **Batafsil → Baribir ishga tushirish**. Fayl nazorat summasi [SHA256.txt](SHA256.txt) da.
 
 Tizim talablari: Windows 10 (1809+) / Windows 11, x64
@@ -45,7 +45,7 @@ Tizim talablari: Windows 10 (1809+) / Windows 11, x64
 - Список недавних проектов, открытие в Проводнике после создания
 - Узбекский, русский, английский; светлая и тёмная тема
 
-Запустите загруженный файл, установка не нужна.
+Установщик [ProyektPapkasi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi-ornatgich.exe) создаёт ярлыки и обновляет старую версию, права администратора не нужны. Файл [ProyektPapkasi.exe](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi.exe) запускается без установки.
 
 ## English
 
@@ -60,7 +60,7 @@ Creates a standard folder structure for a new project in one click. Ready templa
 - Recent projects list, open in Explorer when done
 - Uzbek, Russian, English; light and dark themes
 
-Run the downloaded file, no installation is needed.
+The installer [ProyektPapkasi-ornatgich.exe](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi-ornatgich.exe) adds shortcuts and updates an older version, no administrator rights are needed. The file [ProyektPapkasi.exe](https://github.com/eduhakimov/dasturlar/raw/main/proyekt-papkasi/ProyektPapkasi.exe) runs without installation.
 
 ## Litsenziya
 
