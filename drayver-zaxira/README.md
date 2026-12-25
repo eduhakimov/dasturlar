@@ -1,6 +1,6 @@
 # Drayver zaxiralovchi
 
-**Driver Backup** · Резервное копирование драйверов · 1.0.3
+**Driver Backup** · Резервное копирование драйверов · 1.0.4
 
 Windows'ni qayta o'rnatishdan oldin uchinchi tomon drayverlarini sinflar bo'yicha papkalarga eksport qiladi, manifest va ZIP arxiv yaratadi, keyin ularni bir bosishda qayta o'rnatadi.
 
