@@ -1,6 +1,6 @@
 # Dasturlar
 
-Bahtiyorjon Hakimovning Windows uchun bepul dasturlari. Hammasi o'zbek, rus va ingliz tillarida. Batafsil: [eduhakimov.github.io/ishlar](https://eduhakimov.github.io/ishlar/).
+Bahtiyorjon Hakimovning Windows uchun bepul dasturlari. Hammasi o'zbek, rus va ingliz tillarida. Batafsil: [eduhakimov.uz/ishlar](https://eduhakimov.uz/ishlar/).
 
 | Dastur | Versiya | Yuklab olish |
 |---|---|---|
