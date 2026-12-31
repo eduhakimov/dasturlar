@@ -1,0 +1,45 @@
+Copyright (c) 2026 Bahtiyorjon Hakimov (Hakimov Bahtiyorjon Muzaffar o'g'li)
+All rights reserved. / Barcha huquqlar himoyalangan. / Все права защищены.
+
+ENGLISH
+
+This software, including its user interface, graphics and documentation (the "Software"),
+is the intellectual property of Bahtiyorjon Hakimov and is protected by the copyright laws
+of the Republic of Uzbekistan and international treaties. The source code is not published.
+
+You may download the official compiled files (.exe) published by the author and use them
+free of charge for personal, non-commercial purposes only.
+
+Without the prior written permission of the copyright holder, you may NOT:
+  - sell, rent, sublicense or use the Software for any commercial purpose;
+  - modify, translate, adapt or create derivative works of the Software;
+  - decompile, disassemble or otherwise try to obtain its source code,
+    except where applicable law expressly allows it;
+  - redistribute or re-upload the Software (you may share a link to the official page);
+  - remove or alter this notice or any authorship information.
+
+Third-party components shipped with the Software (Qt / PySide6 under LGPL-3.0, FFmpeg under
+LGPL-3.0 and others listed in THIRD_PARTY_NOTICES.md) remain under their own licenses. The
+restrictions above do not apply to them and do not limit the rights those licenses give you,
+including replacing LGPL libraries with your own modified versions and the reverse
+engineering needed to debug such modifications.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+O'ZBEKCHA
+
+Dasturdan faqat shaxsiy, notijorat maqsadda bepul foydalanish mumkin. Uni sotish, ijaraga
+berish, tijoratda ishlatish, o'zgartirish, kodini tiklash (dekompilyatsiya), qayta tarqatish
+va muallif nomini olib tashlash taqiqlanadi. Rasmiy sahifa havolasini ulashish mumkin.
+Uchinchi tomon komponentlari (Qt, FFmpeg va boshqalar) o'z litsenziyalari bilan tarqatiladi,
+yuqoridagi cheklovlar ularga tegishli emas.
+
+РУССКИЙ
+
+Программу можно бесплатно использовать только в личных некоммерческих целях. Запрещено
+продавать, сдавать в аренду, использовать в коммерческих целях, изменять, декомпилировать,
+распространять повторно и удалять сведения об авторе. Можно делиться ссылкой на официальную
+страницу. Сторонние компоненты (Qt, FFmpeg и другие) распространяются по своим лицензиям,
+ограничения выше на них не действуют.
+
+Contact / Aloqa / Контакты: https://eduhakimov.github.io
